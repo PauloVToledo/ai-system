@@ -1,0 +1,9 @@
+fastapi>=0.110.0
+uvicorn>=0.29.0
+langchain>=0.3.0
+langchain-community>=0.3.0
+lancedb>=0.5.2
+arize-phoenix>=13.0.0
+sentence-transformers>=2.5.1
+pypdf>=4.1.0
+sse-starlette>=2.0.0
